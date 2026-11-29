@@ -6,7 +6,8 @@ title: "Teaching"
 ---
 
 ## Winter Semester 2026
-🛠️ 2026-09 – 2026-12 : [Language Models and Applications](https://rooster.rug.nl/2026-2027?courseOffering=LIX030M10.2026-2027.1) @ University of Groningen (with Rik van Noord & Malvina Nissim)
+🛠️ 2026-08 – 2027-01 : [Language Models and Applications](https://rooster.rug.nl/2026-2027?courseOffering=LIX030M10.2026-2027.1) @ University of Groningen (with Rik van Noord & Malvina Nissim)  
+🧱 2026-11 – 2027-03 : [Foundation Models](https://rooster.rug.nl/2026-2027?courseOffering=LIX052B05.2026-2027.1) @ University of Groningen (with Ruhi Mahadeshwar & Malvina Nissim)
 
 
 ## Winter Semester 2025/26

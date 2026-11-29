@@ -13,10 +13,6 @@ title: "Supervision"
 [Steffen Castle](https://dfki-nlp.github.io/authors/steffen-castle/) (with Sebastian Möller) – PhD @ TU Berlin / DFKI  
 
 ## Ongoing Master's thesis supervisions
-Xhon Taraj – MSc thesis @ TU Berlin: _Evaluating the Role of Context Attributions and Rationales in Building Trust in Clinical Note Simplification_ 
-
-Bowen Zheng – MSc thesis @ TU Berlin: _Grounding LLM Explanations via Structured Concept Spaces_  
-
 Yuxin Xue – MSc thesis @ TU Berlin: _Explaining Factual Knowledge Conflicts Through a Temporal Lens_  
 
 Yoana Tsoneva – MSc thesis @ TU Berlin: _Persona Prompting and Sociodemographic Entanglement in Healthcare LLMs: A Mechanistic Interpretability Study_
@@ -32,6 +28,8 @@ Amina Phuong Wolff – BSc thesis @ TU Berlin: _Uniformity of Language Models: R
 
 
 ## Completed Master's thesis supervisions
+Xhon Taraj – MSc thesis @ TU Berlin: _Evaluating the Role of Context Attributions and Rationales in Building Trust in Clinical Note Simplification_ 
+
 Jonas Peschel (with [Charlott Jakob](https://xplainlp.github.io/authors/charlott-jakob/)) – MSc thesis @ TU Berlin: _Explaining Retrieval Augmented Generation: Automated Fact-Checking with Faithful Answer Attribution_
 
 Valentin Garbe – MSc thesis @ TU Berlin: _Interpreting LLMs' Decision-Making in API Calling and Tool Use_

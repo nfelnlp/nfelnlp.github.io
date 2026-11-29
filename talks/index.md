@@ -5,6 +5,8 @@ author_profile: true
 title: "Talks"
 ---
 
+2027-02-02 : [Computational Linguistics Seminar](https://projects.illc.uva.nl/LaCo/CLS/) @ University of Amsterdam, hosted by Vera Neplenbroek – *Title TBD*  
+
 2026-01-16 : Health NLP Lab @ Uni Tübingen, hosted by [Carsten Eickhoff](https://health-nlp.com) – Describing Features and Circuits in LLMs
 
 2026-01-13 : MLT department @ DFKI Saarbrücken, hosted by [Simon Ostermann](https://www.dfki.de/en/web/research/research-departments/multilinguality-and-language-technology) – Capturing Polysemanticity with PRISM: A Multi-Concept Feature Description Framework

@@ -31,7 +31,7 @@ Yi-Sheng Hsu, **Nils Feldhus**, and Manfred Stede
 ### Training-Free Character-Length Control in Summarization with Diffusion Language Models
 Steffen Castle, **Nils Feldhus**, Christopher Ebert, Leonhard Hennig, and Sebastian Möller  
 *EMNLP 2026 (Main)*  
-[ACL Anthology](https://aclanthology.org/2026.emnlp-main.121/) | [GitHub](https://github.com/DFKI-NLP/delta-diffusion)
+[ACL Anthology](https://aclanthology.org/2026.emnlp-main.121/) | [arXiv](https://arxiv.org/abs/2611.06371) | [GitHub](https://github.com/DFKI-NLP/delta-diffusion)
 
 ### What Are We Measuring in NLG? A Meta-Analysis of Evaluation Trends 2020-2025 
 Jing Yang, **Nils Feldhus**, Salar Mohtaj, Leonhard Hennig, Qianli Wang, Eleni Metheniti, Sherzod Hakimov, Charlott Jakob, Veronika Solopova, Konrad Rieck, David Schlangen, Sebastian Möller, and Vera Schmitt  
@@ -41,7 +41,7 @@ Jing Yang, **Nils Feldhus**, Salar Mohtaj, Leonhard Hennig, Qianli Wang, Eleni M
 ### SimXAI: A Simple Drop-in Layer Increases Interaction Quality and Understanding in Conversational XAI
 Van Bach Nguyen, Qianli Wang, **Nils Feldhus**, Jörg Schlötterer, and Christin Seifert  
 *EMNLP 2026 Findings*  
-[ACL Anthology](https://aclanthology.org/2026.findings-emnlp.20/)
+[ACL Anthology](https://aclanthology.org/2026.findings-emnlp.20/) | [arXiv](https://arxiv.org/abs/2610.41856) | [GitHub](https://github.com/bach-mr/SimXAI)
 
 ### iFlip: Iterative Feedback-driven Counterfactual Example Refinement
 Yilong Wang, Qianli Wang, and **Nils Feldhus**  
