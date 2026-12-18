@@ -20,7 +20,7 @@ Co-organized with Dana Arad, Yonatan Belinkov, Hanjie Chen, Hosein Mohebbi, Aaro
 
 # Session Chair
 
-<img src="https://raw.githubusercontent.com/nfelnlp/nfelnlp.github.io/main/figures/EMNLP_monday_226.jpg?raw=true" width="150px" align="right">
+<img src="https://raw.githubusercontent.com/nfelnlp/nfelnlp.github.io/main/figures/EMNLP_monday_226.jpg?raw=true" width="250px" align="right">
 2026-10-26 : EMNLP 2026 Session 6 "Clinical and Biomedical Applications" Co-chairing with Gaetano Cimino
 
 ---
@@ -43,6 +43,7 @@ Co-organized with Dana Arad, Yonatan Belinkov, Hanjie Chen, Hosein Mohebbi, Aaro
 
 
 # Conference Reviewer
+**EACL 2027 Student Research Workshop**  
 **EACL 2027 System Demonstrations**  
 **ICLR 2027**  
 **EMNLP 2026 System Demonstrations** (Emergency Reviews)  

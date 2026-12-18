@@ -21,6 +21,14 @@ Jingyi Sun, Qianli Wang, Pepa Atanasova, **Nils Feldhus**, and Isabelle Augenste
 
 ---
 
+## 2027
+### Detecting Contextual Hallucinations by Pooling and Probing Attention-Head Outputs
+Steffen Castle, Maximilian Dustin Nasert, Christopher Ebert, Leonhard Hennig, Sebastian Möller, and **Nils Feldhus**  
+*ICLR 2027*  
+Pre-print available soon  
+[OpenReview](https://openreview.net/forum?id=Ez2fKIyYoo)
+
+
 ## 2026
 
 ### Evaluating LLM-generated Explanatory Dialogue Turns through Dialogue Completion
@@ -66,7 +74,7 @@ Antonin Poché, Fanny Jourdan, **Nils Feldhus**, Qianli Wang, Jing Yang, Simon O
 ### Metric Cards Make Blind Spots Legible
 Minh Anh Nguyen and **Nils Feldhus**  
 *INLG 2026*  
-[Proceedings](https://2026.inlgmeeting.org/static/proceedings/long/watermarked_pdfs/20.pdf) | [GitHub](https://github.com/ma-nguyen/nlg-metric-card)
+[ACL Anthology](https://aclanthology.org/2026.inlg-long.20/) | [Proceedings](https://2026.inlgmeeting.org/static/proceedings/long/watermarked_pdfs/20.pdf) | [GitHub](https://github.com/ma-nguyen/nlg-metric-card)
 
 ### Semantic Similarity is Multidimensional: Variation-Aware Evaluation for Medical Text
 Akhil Juneja, **Nils Feldhus**, and Roland Roller  

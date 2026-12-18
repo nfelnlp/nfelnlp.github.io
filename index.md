@@ -28,6 +28,11 @@ I am open to collaborations on rationale generation, concept explanations, text 
   </thead>
   <tbody>
     <tr>
+      <td><nobr>2026-12-18</nobr></td>
+      <td>Accept</td>
+      <td>Last-author paper on the detection of contextual hallucinations via attention head probing led by Steffen will be part of next year's ICLR conference program!</td>
+    </tr>
+    <tr>
       <td><nobr>2026-09-23</nobr></td>
       <td>Accept</td>
       <td>The simulatability evaluation study by Antonin and the RAG hallucination detection extended abstract by Steffen have been accepted at <a href="./publications/#2026">BlackboxNLP</a>. Also, a new pre-print on chain-of-thought faithfulness evaluation via SAE concept alignment led by Qianli is out now.</td>
