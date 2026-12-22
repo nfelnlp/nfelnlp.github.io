@@ -25,8 +25,7 @@ Jingyi Sun, Qianli Wang, Pepa Atanasova, **Nils Feldhus**, and Isabelle Augenste
 ### Detecting Contextual Hallucinations by Pooling and Probing Attention-Head Outputs
 Steffen Castle, Maximilian Dustin Nasert, Christopher Ebert, Leonhard Hennig, Sebastian Möller, and **Nils Feldhus**  
 *ICLR 2027*  
-Pre-print available soon  
-[OpenReview](https://openreview.net/forum?id=Ez2fKIyYoo)
+[OpenReview](https://openreview.net/forum?id=Ez2fKIyYoo) | [arXiv](https://arxiv.org/abs/2612.34434) | [GitHub](https://github.com/DFKI-NLP/headaxis)
 
 
 ## 2026

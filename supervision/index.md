@@ -17,7 +17,7 @@ Yuxin Xue – MSc thesis @ TU Berlin: _Explaining Factual Knowledge Conflicts Th
 
 Yoana Tsoneva – MSc thesis @ TU Berlin: _Persona Prompting and Sociodemographic Entanglement in Healthcare LLMs: A Mechanistic Interpretability Study_
 
-Moritz Maximilian Hechtbauer (with Nils Schwager) – MSc thesis @ TU Berlin: _Agentic Auto-Interpretability under Computational Constraints_ 
+Moritz Maximilian Hechtbauer (with [Nils Schwager](https://cl-trier.github.io/people/nils-schwager/)) – MSc thesis @ TU Berlin: _Agentic Auto-Interpretability under Computational Constraints_ 
 
 ## Ongoing Bachelor's thesis supervisions
 Marcel Andreas Franziskus Riedel – BSc thesis @ TU Berlin: _Flattery vs. Correction: How Sycophantic LLMs Behavior Shape User Perception and Verification Behavior_
